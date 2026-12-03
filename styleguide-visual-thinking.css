@@ -379,13 +379,6 @@
         font-weight: bold;
         font-family: "Quantico", Arial, Helvetica, sans-serif;
 
-    .button-checked {
-        background-color: var(--dark-accent);
-        color: var(--color-neutral-light);
-        padding: 20px 33px 20px 33px;
-        border: none;
-        font-weight: 500;
-        font-size: 14px;
     }
 
     .button-unchecked {
