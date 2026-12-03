@@ -314,6 +314,10 @@
         align-items: center;
         gap: 20px;
 
+        img {
+            width: 23px;
+        }
+
         .input {
             border: none;
             font-size: 20px;
