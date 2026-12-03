@@ -88,6 +88,12 @@
 
     /* Kleuren */
 
+    .colors {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 50px;
+    }
+
     .light-accent {
         background-color: var(--light-accent);
     }
