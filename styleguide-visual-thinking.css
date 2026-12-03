@@ -231,26 +231,22 @@
     }
 
     .paragraph-title {
-        font-family: "Yrsa", 'Times New Roman', Times, serif;
         font-weight: 700;
         font-size: 19px;
     }
 
     .paragraph-body {
-        font-family: "Yrsa", 'Times New Roman', Times, serif;
         font-size: 16px;
         line-height: 1.5;
     }
 
     .paragraph-article {
-        font-family: "Yrsa", 'Times New Roman', Times, serif;
         font-size: 17px;
         line-height: 1.7;
         letter-spacing: 0.1ch;
     }
 
     .list {
-        font-family: "Yrsa", 'Times New Roman', Times, serif;
         font-size: 16px;
     }
 
@@ -261,7 +257,6 @@
     }
 
     .Table chart-data {
-        font-family: "Yrsa", 'Times New Roman', Times, serif;
         font-size: 16px;
         font-weight: 100;
     }
@@ -289,18 +284,15 @@
     }
 
     .alineakop {
-        font-family: "Yrsa", 'Times New Roman', Times, serif;
         font-weight: 700;
     }
 
     .alinea-body {
-        font-family: "Yrsa", 'Times New Roman', Times, serif;
         font-size: 16px;
         line-height: 1.5;
     }
 
     .alinea-article {
-        font-family: "Yrsa", 'Times New Roman', Times, serif;
         font-size: 17px;
         line-height: 1.7;
     }
