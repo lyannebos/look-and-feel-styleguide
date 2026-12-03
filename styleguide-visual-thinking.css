@@ -218,6 +218,13 @@
         font-family: "Yrsa", 'Times New Roman', Times, serif;
     }
 
+    section h2 {
+        margin-top: 50px;
+    }
+
+    .koppen {
+        margin-top: 0;
+    }
 
     .paragraph-title {
         font-family: "Yrsa", 'Times New Roman', Times, serif;
