@@ -210,11 +210,15 @@
 
     /* Typografie */
 
-    * {
-        font-family: "Quantico";
+    body {
+        font-family: "Yrsa", 'Times New Roman', Times, serif;
     }
 
-    body {
+    h1, h2, h3, h4, h5, h6 {
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
+    }
+
+    p, code, figcaption, td {
         font-family: "Yrsa", 'Times New Roman', Times, serif;
     }
 
