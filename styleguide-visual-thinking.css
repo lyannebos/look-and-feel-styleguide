@@ -353,6 +353,7 @@
         font-weight: 500;
         font-size: 16px;
         font-weight: bold;
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
     }
 
     .button-focus,
@@ -365,6 +366,7 @@
         font-size: 16px;
         border: 3px solid var(--dark-accent);
         font-weight: bold;
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
     }
 
     .button-reversed {
@@ -375,6 +377,7 @@
         font-weight: 500;
         font-size: 16px;
         font-weight: bold;
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
 
     .button-checked {
         background-color: var(--dark-accent);
