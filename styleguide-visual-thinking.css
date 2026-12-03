@@ -266,10 +266,11 @@
         font-size: 17px;
         font-weight: 700;
         text-align: center;
+        padding: 30px;
         margin: 5ch;
         background-color: var(--color-theme-02-dark);
         color: var(--color-neutral-light);
-
+        margin-left: 0;
     }
 
     /* Formulier elementen */
