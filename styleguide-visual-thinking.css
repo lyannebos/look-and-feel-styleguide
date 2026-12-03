@@ -251,7 +251,7 @@
     }
 
     .chart-title {
-        font-family: "Quantico";
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
         font-size: 17px;
         font-weight: 700;
     }
@@ -261,8 +261,8 @@
         font-weight: 100;
     }
 
-    .quote {
-        font-family: "Quantico";
+    .quote p {
+        font-family: "Quantico", Arial, Helvetica, sans-serif;
         font-size: 17px;
         font-weight: 700;
         text-align: center;
