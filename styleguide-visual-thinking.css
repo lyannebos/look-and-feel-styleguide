@@ -322,7 +322,8 @@
             border: none;
             font-size: 20px;
             width: 100%;
-        }
+            font-weight: bold;
+        }  
     }
 
     .searchbar-blue {
@@ -340,6 +341,7 @@
 
         .input2::placeholder {
             color: var(--dark-accent);
+            font-weight: bold;
         }
     }
 
@@ -350,6 +352,7 @@
         border: none;
         font-weight: 500;
         font-size: 16px;
+        font-weight: bold;
     }
 
     .button-focus,
@@ -360,7 +363,8 @@
         border: none;
         font-weight: 500;
         font-size: 16px;
-        border: 3px solid var(--dark-accent)
+        border: 3px solid var(--dark-accent);
+        font-weight: bold;
     }
 
     .button-reversed {
@@ -370,7 +374,7 @@
         border: none;
         font-weight: 500;
         font-size: 16px;
-    }
+        font-weight: bold;
 
     .button-checked {
         background-color: var(--dark-accent);
@@ -400,6 +404,7 @@
         font-size: 14px;
         cursor: pointer;
         margin-right: 10px;
+        font-weight: bold;
     }
 
     .checkbox input[type="checkbox"] {
@@ -420,6 +425,7 @@
         font-weight: 500;
         font-size: 14px;
         cursor: pointer;
+        font-weight: bold;
     }
 
     .radio input[type="radio"] {
