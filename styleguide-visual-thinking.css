@@ -306,10 +306,6 @@
         font-size: 16px;
     }
 
-    .koppen {
-        font-family: "Rigid square";
-    }
-
     .searchbar {
         border: 2px solid var(--color-neutral-normal);
         padding: 10px 20px 10px 20px;
